@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184">
+<defs><linearGradient id="bg"><stop stop-color="#0d1423"/><stop offset="1" stop-color="#15335b"/></linearGradient></defs>
+<rect width="440" height="184" rx="16" fill="url(#bg)"/>
+<g font-family="Arial, sans-serif"><text x="24" y="44" fill="#72c8ff" font-size="16" font-weight="bold" letter-spacing="2">KUBERNETES</text>
+<text x="22" y="102" font-weight="bold" font-size="34" fill="#f8fafc">Bookstore</text>
+<text x="24" y="142" font-size="20" fill="#ced9e9">Monitoring + alerts</text><path d="M273 52H412M273 92H412M273 132H412" stroke="#47709b" stroke-dasharray="4 4"/><path d="M273 121L293 113L308 118L326 86L341 96L356 49L377 103L392 111L412 98" fill="none" stroke="#72c8ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="356" cy="49" r="11" fill="#fc9a6e"/><circle cx="356" cy="49" r="4" fill="#121929"/></g></svg>
